@@ -1,10 +1,10 @@
 ---
 title: 'The mission field'
 date: 2026-11-30
-summary: 'Reflecting on why my heart breaks for college ministry'
+summary: 'Reflecting on what makes college ministry so special'
 cover: '../photos/2026-11-13-reunion.jpg'
 coverAlt: 'A group of believers in Boston'
-coverCaption: 'Reflecting on what makes college ministry so special'
+coverCaption: 'An impromptu reunion during my first night back in Boston'
 #tags: ['update', 'prayer']
 songs:
   - title: 'Whole Heart (Hold Me Now) [Live]'
