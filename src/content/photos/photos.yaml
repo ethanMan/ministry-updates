@@ -30,6 +30,11 @@
 #
 # Once there are a lot of photos, subfolders work: put the file in
 # src/content/photos/2026/ and list it as '2026/retreat.jpg'.
+'2026-11-13-reunion.jpg':
+  date: 2026-11-13
+  caption: 'A quick ice cream reunion during my visit back to Boston.'
+  alt: 'A group of college students.'
+
 '2026-09-11-class28.jpg':
   date: 2026-09-11
   caption: 'The 28th class of GCTC.'
