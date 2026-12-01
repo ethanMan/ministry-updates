@@ -17,7 +17,7 @@ songs:
     art: '../songs/i-met-jesus-in-miami.jpg'
     spotify: 'https://open.spotify.com/track/3gNXfvAvAaozZlySToX3fU?si=cc8868b6eaf84f11'
     appleMusic: 'https://music.apple.com/us/album/awestruck/1735729743?i=1735729875'
-draft: true
+draft: false
 ---
 
 Hello!
